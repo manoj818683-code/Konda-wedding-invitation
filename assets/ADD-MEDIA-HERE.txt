@@ -1,0 +1,6 @@
+Place your own media files in this folder:
+- groom.jpg
+- bride.jpg
+- wedding-music.mp3
+
+The ZIP does not contain personal portraits or a licensed music track.
